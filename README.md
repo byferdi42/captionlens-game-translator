@@ -125,6 +125,10 @@ From Nino:
 
 Specific to CaptionLens: drawing over the TV's own HDMI screen, the background service, keyframe-only decoding for low CPU load, the subtitle box and position filters, live translation and the local cache.
 
+## Thanks
+
+Thanks to [Yunus Demirbağ](https://github.com/yunusdemirbag) and everyone who contributes to [Nino Game Translator](https://github.com/yunusdemirbag/nino-game-translator): for working out the Xbox connection, for publishing it as open source, and for the shared translation pool that makes the Turkish subtitles possible. If you want the full experience on phone and TV, with more games and languages, use Nino.
+
 ## License
 
 Because of the code taken from Nino, CaptionLens is also licensed under the **GNU Affero General Public License v3.0** (version 3 only). See `LICENSE` and `NOTICE`. Anyone who distributes a modified copy must publish the complete source code under the same license.
