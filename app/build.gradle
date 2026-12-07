@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.captionlens.tv'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.captionlens.tv'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+        // Hedef TV 32 bit; başka ABI eklemek yalnız APK'yı büyütür.
+        ndk { abiFilters 'armeabi-v7a' }
+    }
+    // Nino'dan alınan kaynaklar ayrı klasörde durur.
+    sourceSets.main.java.srcDirs = ['src/main/kotlin', 'src/nino/kotlin']
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.debug }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    packaging { resources { excludes += ['META-INF/versions/*/OSGI-INF/MANIFEST.MF', 'META-INF/DEPENDENCIES'] } }
+    lint { abortOnError false }
+}
+
+dependencies {
+    implementation 'io.github.webrtc-sdk:android:144.7559.15'
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+}

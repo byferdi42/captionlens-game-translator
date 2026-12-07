@@ -1,0 +1,15 @@
+CaptionLens Game Translator
+
+This program is free software under the GNU Affero General Public License,
+version 3 only (see LICENSE). It comes with no warranty.
+
+It includes source code from Nino Game Translator
+(https://github.com/yunusdemirbag/nino-game-translator),
+Copyright (C) 2026 Yunus Demirbağ and Nino contributors, AGPL-3.0-only:
+the files under app/src/nino/ (Xbox remote play connection, HTTP/JSON helpers,
+pack key and subtitle line helpers), some of them modified as noted in their
+headers. The lookup order in app/src/main/kotlin/com/captionlens/tv/Lookup.kt follows
+Nino's pack lookup.
+
+Anyone who distributes a modified copy must publish the complete source code
+under the same license.
